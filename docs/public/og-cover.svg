@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7FAFF"/>
+      <stop offset="52%" stop-color="#EAF3FF"/>
+      <stop offset="100%" stop-color="#DBEAFE"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="650" y1="120" x2="1120" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <path d="M620 470C740 310 880 260 1160 170" stroke="url(#ribbon)" stroke-width="58" stroke-linecap="round"/>
+  <rect x="720" y="110" width="330" height="390" rx="30" fill="#FFFFFF" fill-opacity="0.52" stroke="#FFFFFF" stroke-width="2" transform="rotate(-7 885 305)"/>
+  <rect x="770" y="130" width="340" height="400" rx="32" fill="#FFFFFF" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="2.5"/>
+  <rect x="812" y="182" width="120" height="22" rx="11" fill="#EAF3FF"/>
+  <rect x="812" y="232" width="236" height="16" rx="8" fill="#2563EB"/>
+  <rect x="812" y="268" width="256" height="14" rx="7" fill="#38BDF8"/>
+  <rect x="812" y="302" width="190" height="14" rx="7" fill="#14B8A6"/>
+  <rect x="812" y="362" width="256" height="96" rx="18" fill="#F7FAFF" stroke="#BFDBFE" stroke-width="1.5"/>
+  <text x="88" y="218" fill="#2563EB" font-family="system-ui,-apple-system,sans-serif" font-size="26" font-weight="700">CLASH DINGYUE MANUAL · clashdingyue.mom</text>
+  <text x="88" y="302" fill="#101C34" font-family="system-ui,-apple-system,sans-serif" font-size="66" font-weight="800">Clash订阅指南</text>
+  <text x="88" y="370" fill="#53647E" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="500">Clash 机场推荐 · 节点订阅 · 客户端配置 · 故障排查</text>
+  <rect x="88" y="426" width="230" height="52" rx="26" fill="#2563EB"/>
+  <text x="128" y="460" fill="#FFFFFF" font-family="system-ui,-apple-system,sans-serif" font-size="24" font-weight="700">30 家品牌实录</text>
+  <rect x="338" y="426" width="250" height="52" rx="26" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="2"/>
+  <text x="372" y="460" fill="#101C34" font-family="system-ui,-apple-system,sans-serif" font-size="24" font-weight="700">40 篇原创深度文档</text>
+</svg>

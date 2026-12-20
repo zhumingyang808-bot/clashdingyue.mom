@@ -1,0 +1,15 @@
+node_modules/
+dist/
+dist-preview/
+dist-prod/
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+.env
+.env.*
+reports/
+private/
+releases/
+*.log
+*.zip
+.DS_Store
+Thumbs.db

@@ -1,0 +1,312 @@
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+body {
+  background-color: var(--ic-bg);
+  color: var(--ic-ink);
+  font-feature-settings: "tnum" on;
+  overflow-x: clip;
+}
+
+/* 顶部悬浮式半透明冰晶玻璃导航栏 */
+.VPNav {
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+}
+
+.VPNavBar {
+  background: var(--ic-glass) !important;
+  border-bottom: 1px solid var(--ic-border) !important;
+  box-shadow: 0 4px 20px rgba(16, 28, 52, 0.04);
+  transition: box-shadow 0.22s ease, background-color 0.22s ease;
+}
+
+.ic-scrolled .VPNavBar {
+  box-shadow: 0 10px 30px rgba(16, 28, 52, 0.09);
+}
+
+/* 长文章右侧目录独立滚动，避免遮挡或溢出 */
+.VPDocAsideOutline .content {
+  max-height: calc(100vh - 340px);
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+
+.VPNavBar.has-sidebar .content-body {
+  background: transparent !important;
+}
+
+.VPNavBarTitle .title {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--ic-ink);
+}
+
+/* 导航栏红色“热门”标识给机场推荐 */
+.VPNavBarMenuLink[href="/airport/"]::after {
+  content: "热门";
+  display: inline-flex;
+  align-items: center;
+  margin-left: 5px;
+  padding: 1px 6px;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #FFFFFF;
+  background: linear-gradient(135deg, #EF4444, #DC2626);
+  border-radius: 999px;
+  vertical-align: middle;
+}
+
+/* 多级文档侧边栏冰晶质感 */
+.VPSidebar {
+  background: var(--ic-glass) !important;
+  backdrop-filter: blur(16px);
+  border-right: 1px solid var(--ic-border) !important;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(37, 99, 235, 0.25) transparent;
+}
+
+.VPSidebarItem .item .link {
+  border-radius: 10px;
+  padding: 5px 10px;
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.VPSidebarItem.is-active > .item > .link {
+  background: var(--ic-ice);
+  color: var(--ic-primary) !important;
+  font-weight: 700;
+}
+
+/* 桌面端宽屏三栏文档阅读优化 */
+.VPDoc.has-aside .content-container {
+  max-width: 860px !important;
+}
+
+.VPDoc .content {
+  padding-bottom: 64px !important;
+}
+
+.vp-doc {
+  font-size: 16px;
+  line-height: 1.82;
+  color: var(--ic-ink);
+}
+
+.vp-doc h1 {
+  font-size: clamp(1.75rem, 3vw, 2.3rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.28;
+  margin-bottom: 18px;
+}
+
+.vp-doc h2 {
+  font-size: 1.42rem;
+  font-weight: 750;
+  margin-top: 2.2em;
+  padding-top: 1.2em;
+  border-top: 1px solid var(--ic-border);
+}
+
+.vp-doc h3 {
+  font-size: 1.16rem;
+  font-weight: 700;
+  margin-top: 1.6em;
+}
+
+.vp-doc p,
+.vp-doc li {
+  color: var(--ic-ink);
+}
+
+.vp-doc blockquote {
+  background: var(--ic-ice);
+  border-left: 4px solid var(--ic-primary);
+  border-radius: 0 var(--ic-radius-sm) var(--ic-radius-sm) 0;
+  padding: 14px 18px;
+  color: var(--ic-ink);
+}
+
+.vp-doc table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: var(--ic-radius-sm);
+  border: 1px solid var(--ic-border);
+  background: var(--ic-surface);
+  margin: 20px 0;
+}
+
+.vp-doc th {
+  background: var(--ic-ice);
+  color: var(--ic-ink);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.vp-doc th,
+.vp-doc td {
+  border-color: var(--ic-border);
+  padding: 11px 14px;
+}
+
+.vp-doc div[class*="language-"] {
+  border-radius: var(--ic-radius-sm);
+  border: 1px solid var(--ic-border);
+  box-shadow: var(--ic-shadow-sm);
+}
+
+/* 冰晶玻璃通用工具类 */
+.ic-glass-card {
+  background: var(--ic-glass);
+  backdrop-filter: blur(18px) saturate(150%);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  border: 1px solid var(--ic-border);
+  border-radius: var(--ic-radius-md);
+  box-shadow: var(--ic-shadow-md);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.ic-glass-card:hover {
+  border-color: var(--ic-border-strong);
+}
+
+.ic-glass-panel {
+  background: var(--ic-glass);
+  backdrop-filter: blur(22px) saturate(160%);
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
+  border: 1px solid var(--ic-border);
+  border-radius: var(--ic-radius-lg);
+  box-shadow: var(--ic-shadow-lg);
+}
+
+.ic-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 20px;
+  border-radius: var(--ic-radius-sm);
+  background: linear-gradient(135deg, #2563EB, #1D4ED8);
+  color: #FFFFFF !important;
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: none !important;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  box-shadow: 0 8px 22px rgba(37, 99, 235, 0.28);
+  cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+}
+
+.ic-btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px rgba(37, 99, 235, 0.36);
+  filter: brightness(1.04);
+}
+
+.ic-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: var(--ic-radius-sm);
+  background: var(--ic-surface);
+  color: var(--ic-ink) !important;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none !important;
+  border: 1px solid var(--ic-border-strong);
+  cursor: pointer;
+  transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+}
+
+.ic-btn-secondary:hover {
+  background: var(--ic-ice);
+  border-color: var(--ic-primary);
+  transform: translateY(-1px);
+}
+
+.ic-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: var(--ic-radius-pill);
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--ic-ice);
+  color: var(--ic-primary);
+  border: 1px solid var(--ic-border);
+}
+
+/* 可访问性焦点可见 */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--ic-primary);
+  outline-offset: 2px;
+}
+
+/* 减少动态效果偏好 */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* 移动端防横向溢出与触控优化 */
+@media (max-width: 1180px) {
+  .VPNavBarMenuLink {
+    padding: 0 7px !important;
+    font-size: 13px !important;
+  }
+  .pf-nav-label,
+  .pf-kbd {
+    display: none !important;
+  }
+}
+
+@media (max-width: 960px) {
+  .VPNavBarMenuLink {
+    padding: 0 3.5px !important;
+    font-size: 11.5px !important;
+  }
+  .VPNavBarMenuLink[href="/airport/"]::after {
+    display: none !important;
+  }
+  .VPNavBarTitle .title {
+    font-size: 13px !important;
+  }
+  .VPNavBar .container {
+    padding: 0 8px !important;
+  }
+  .nav-search-slot {
+    margin-right: 4px !important;
+  }
+  .pf-nav-trigger {
+    padding: 0 8px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .vp-doc {
+    font-size: 15px;
+    line-height: 1.78;
+  }
+  .ic-glass-panel {
+    border-radius: 22px;
+  }
+}

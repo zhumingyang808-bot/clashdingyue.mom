@@ -1,0 +1,33 @@
+name: Auto Build & Bing IndexNow Notify
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  indexnow-notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Build production sitemap
+        run: npm run build:prod
+
+      - name: Wait for Cloudflare Pages / Apache deploy propagation
+        run: sleep 45
+
+      - name: Submit sitemap URLs to Bing IndexNow
+        run: node scripts/submit-indexnow.mjs
+        continue-on-error: true
